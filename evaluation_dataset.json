@@ -1,0 +1,82 @@
+[
+  {
+    "id": "q_4649",
+    "question": "What happens when a high priority task is indirectly preempted by a lower priority task?",
+    "ground_truth": "It effectively inverts the relative priorities of the two tasks, violating the priority model where high priority tasks should only be prevented from running by higher priority tasks or briefly by low priority tasks that quickly complete their use of a shared resource.",
+    "reference_chunk": "which a high priority task is indirectly preempted by a lower priority task effectively \"inverting\" the relative priorities of the two tasks. This violates the priority model that high priority tasks can only be prevented from running by higher priority tasks and briefly by low priority tasks which will quickly complete their use of a resource shared by the high and low priority tasks. www.BrainKart.com https://play.google.com/store/apps/details?id=info.therithal.brainkart.annauniversitynotes&hl=en_IN",
+    "source": "Introduction to Operating Systems - CS3451 - Question Bank and Important 2 Marks Questions with Answer - Copy.pdf",
+    "page": 35
+  },
+  {
+    "id": "q_4389",
+    "question": "What is the source of the 'DEPT OF CSE PA GE 21 management?' question from November/December 2016?",
+    "ground_truth": "The source is BrainKart.com, accessible via the URL: https://play.google.com/store/apps/details?id=info.therithal.brainkart.annauniversitynotes&hl=en_IN",
+    "reference_chunk": "DEPT OF CSE PA GE 21 management? (8) [U] (NOV/DEC 2016) www.BrainKart.com https://play.google.com/store/apps/details?id=info.therithal.brainkart.annauniversitynotes&hl=en_IN",
+    "source": "Introduction to Operating Systems - CS3451 - Question Bank and Important 2 Marks Questions with Answer - Copy.pdf",
+    "page": 18
+  },
+  {
+    "id": "q_3956",
+    "question": "What is the purpose of an interrupt in computing systems?",
+    "ground_truth": "An interrupt is used to signal the completion of an I/O operation to avoid the need for device polling.",
+    "reference_chunk": "ol is then returned to the interrupted context and instruction. A trap is a software-generated interrupt. An interrupt can be used to signal the completion of an I/O to obviate the need for device polling. 36. What are the disadvantages of multiprocessor systems? (NOV/DEC 2016) [R] \u25cf If one processor fails then it will affect in the speed \u25cf Multiprocessor systems are expensive. \u25cf Complex OS is required. \u25cf It's more complex. \u25cf It requires context switching which slightly impacts 37. Consider memory systems with a cache access time of 10 ns and a memory access time of 110 ns-assume the memory access time includes the time to check the cache. if the effective access time is 10 % greater than the cache access time, What is the hit ration H? (APR/MAY 2017) [E] www.BrainKart.com https://play.google.com/store/apps/details?id=info.therithal.brainkart.annauniversitynotes&hl=en_IN",
+    "source": "Introduction to Operating Systems - CS3451 - Question Bank and Important 2 Marks Questions with Answer - Copy.pdf",
+    "page": 13
+  },
+  {
+    "id": "q_5725",
+    "question": "What are the two approaches to handling multiple interrupts in a processor?",
+    "ground_truth": "Two approaches can be taken to dealing with interrupts: 1) Disabled Interrupt \u2013 Processor ignores any new interrupt request signal, and 2) Define Priority for interrupt \u2013 It allows an interrupt of higher priority.",
+    "reference_chunk": "DEPT OF CSE PA GE 21 4. What is an Interrupt? [R] \u25cf Interrupt are provided primarily as way to improve processor utilization. \u25cf It is a mechanism by which other modules( I/O, Memory) may interrupt the normal sequencing of the processor. Classes of interrupts:- \u25cf Program \u25cf Timer \u25cf I/O \u25cf Hardware failure 5. How are multiple interrupt dealt with? [An] Two approaches can be taken to dealing with interrupts \u25cf Disabled Interrupt \u2013 Processor ignores any new interrupt request signal. \u25cf Define Priority for interrupt \u2013 It allows an interrupt of higher priority. 6. What characteristics distinguish the various elements of a memory hierarchy? [R] Characteristics are 1. Cost Per bit 2. Capacity 3. Access Time 4. Frequency of access to the memory by the processo 7. What is Cache Memory? [R] 1. Cache memory is invisible to the OS 2. It interacts with other memory management hardware 3. Cache contains a copy of a portion of main memory .",
+    "source": "Introduction to Operating Systems - CS3451 - Question Bank and Important 2 Marks Questions with Answer - Copy.pdf",
+    "page": 5
+  },
+  {
+    "id": "q_4627",
+    "question": "What actions does a thread library take to perform a context switch between user-level threads?",
+    "ground_truth": "To context switch between user-level threads, the thread library only needs to save the thread-specific context, which includes the program counter, CPU registers, and the thread-specific stack pointer.",
+    "reference_chunk": "ch has to occur to load the OS (which then serves the system call).Most details of OS interface hidden from programmer by API Managed by run-time support library (Set of functions built into libraries included with compiler.) 30. Describe the actions taken by a thread library to context switch between user- level threads. [An] The user-level threads are known only within a given process. To context switch, we only need to save the thread-specific context: the program counter, CPU registers, and the thread-specific stack pointer 31. What is the purpose of system programs? (May/Jun 2016) [R] System programs can be thought of as bundles of useful system calls. They provide basic functionality to users so that users do not need to write their own programs to solve common problems. 32. What are the advantages of peer-to-peer systems over client-server systems?",
+    "source": "Introduction to Operating Systems - CS3451 - Question Bank and Important 2 Marks Questions with Answer - Copy.pdf",
+    "page": 11
+  },
+  {
+    "id": "q_5028",
+    "question": "What is the content of the NEED matrix for the given system snapshot according to the banker's algorithm?",
+    "ground_truth": "The NEED matrix is calculated as (Max - Allocation) for each process and resource. For the given snapshot, the NEED matrix is: P0: (7-0, 5-1, 3-0) = (7, 4, 3); P1: (3-2, 2-0, 2-0) = (1, 2, 2); P2: (9-3, 0-0, 2-2) = (6, 0, 0); P3: (2-2, 2-1, 2-1) = (0, 1, 1); P4: (4-0, 3-0, 3-2) = (4, 3, 1).",
+    "reference_chunk": "DEPT OF CSE PA GE 21 (1) Define safety algorithm. (2) What is the content of the matrix Need? (3) Is the system in a safe state? (4) If a request from process P1 arrives for (0, 4, 2, 0), can the request be granted immediately? 11) (i) What is meant by critical section problem? Propose a solution based on bakery algorithm. (ii) Consider the following snapshot of a system: P0 \u2013 P4 are 5 processes present and A, B, C, D are the resources. The maximum need of a Process and the allocated resources details are given in the table. Answer the following based on banker\u2018s algorithm. (1) What is the content of NEED matrix? (2) Is the system in a safe state? (3) If a request from process P0 arrives for (0, 2, 0) can the request be granted immediately. [E] Allocation Max Available A B C A B C A B C P0 0 1 0 7 5 3 3 3 2 P1 2 0 0 3 2 2 P2 3 0 2 9 0 2 P3 2 1 1 2 2 2 P4 0 0 2 4 3 3 12) Discuss the threading issues which are considered with multithreaded programs.",
+    "source": "Introduction to Operating Systems - CS3451 - Question Bank and Important 2 Marks Questions with Answer - Copy.pdf",
+    "page": 41
+  },
+  {
+    "id": "q_9533",
+    "question": "What is the definition of PThreads according to the POSIX standard?",
+    "ground_truth": "PThreads refers to the POSIX standard defining an API for thread creation and synchronization. This is a specification for thread behavior, not an implementation.",
+    "reference_chunk": "DEPT OF CSE PA GE 21 is called asynchronous cancellation. \u2022 Deferred cancellation: The target thread can periodically check if it should terminate, allowing the target thread an opportunity to terminate itself in an orderly fashion. 18. Define PThreads[R] PThreads refers to the POSIX standard defining an API for thread creation and synchronization. This is a specification for thread behavior, not an implementation. 19. What is critical section problem?[R] Consider a system consists of 'n' processes. Each process has segment of code called a critical section, in which the process may be changing common variables, updating a table, writing a file. When one process is executing in its critical section, no other process can be allowed to execute in its critical section. 21. What are the requirements that a solution to the critical section problem must satisfy?[R] The three requirements are \u25cf Mutual exclusion \u25cf Progress & Bounded waiting 22. Define mutual exclusion.",
+    "source": "Introduction to Operating Systems - CS3451 - Question Bank and Important 2 Marks Questions with Answer - Copy.pdf",
+    "page": 28
+  },
+  {
+    "id": "q_4194",
+    "question": "What are the topics covered in the DEPT OF CSE PA GE 21 document related to multiprocessor organizations and memory access?",
+    "ground_truth": "The document covers topics such as: discussing different multiprocessor organizations with block diagrams (NOV/DEC 2016), explaining the concept of multiprocessor and multicore organizations (APR/MAY 2017), and discussing direct memory access (APR/MAY 2017).",
+    "reference_chunk": "DEPT OF CSE PA GE 21 (ii)Discuss the different multiprocessor organizations with block diagrams [An] (8) (NOV/DEC 2016) 19.(i)Explain the concept of multiprocessor and Multicore organizations (7) [U] (APR/MAY 2017) (ii) Discuss about direct memory access (6) [U] (APR/MAY 2017) 20.(i) Explain the various structures of an operating system (8) [U](APR/MAY 2017) (ii)Describe system calls and system programs in detail with neat sketch (5) [An] (APR/MAY 2017) 21. Explain Cache memory and its mapping. [U](13) (NOV/DEC 2017) 22. Describe evolution of operating system. [U](13) (NOV/DEC 2017) 23. State the operating system structure. Describe the operating-system operations in detail. Justify the reason why the lack of a hardware-supported dual mode an cause serious shortcoming in an operating system? (13) [U] (APR/MAY 2018) 24. i) Give reason why caches are useful. What problems do they solve? What problems do they cause?",
+    "source": "Introduction to Operating Systems - CS3451 - Question Bank and Important 2 Marks Questions with Answer - Copy.pdf",
+    "page": 19
+  },
+  {
+    "id": "q_2431",
+    "question": "Where can one find reports of the technical decisions made by the IASB and the IFRS Interpretations Committee?",
+    "ground_truth": "The IASB\u2019s technical decisions are reported in the IASB\u00ae Update, and the Committee\u2019s technical decisions are reported in the IFRIC\u00ae Update.",
+    "reference_chunk": "er do not purport to set out what would be an acceptable or unacceptable application of IFRS\u00ae Accounting Standards. The IASB\u2019s technical decisions are made in public and are reported in the IASB\u00ae Update. The Committee\u2019s technical decisions are made in public and are reported in IFRIC\u00ae Update. Introduction 1. At its November 2025 meeting, the IFRS Interpretations Committee (Committee) published a tentative agenda decision about the application of the requirements in paragraphs 15\u201324 of IAS 1 Presentation of Financial Statements relating to fair presentation and compliance with IFRS Accounting Standards.1 2. The objective of this paper is: (a) to summarise and analyse comments on the tentative agenda decision; and (b) to ask the Committee whether it agrees with our recommendation to finalise the agenda decision. Structure 3.",
+    "source": "5. AP4-Fair Presentation (IAS 1)-Comment letters.pdf",
+    "page": 1
+  },
+  {
+    "id": "q_7247",
+    "question": "What are the three requirements that a solution to the critical section problem must satisfy?",
+    "ground_truth": "The three requirements are mutual exclusion, progress, and bounded waiting.",
+    "reference_chunk": "ements that a solution to the critical section problem must satisfy?[R] The three requirements are \u25cf Mutual exclusion \u25cf Progress & Bounded waiting 22. Define mutual exclusion. (MAY/JUNE 2013)[R] Mutual exclusion refers to the requirement of ensuring that no two process or threads are in their critical section at the same time. i.e. If process Pi is executing in its critical section, then no other processes can be executing in their critical sections. 23. Define entry section and exit section.[R] The critical section problem is to design a protocol that the processes can use to cooperate. Each process must request permission to enter its critical section. Entry Section: The section of the code implementing this request is the entry section. Exit Section: The section of the code following the critical section is an exit section. www.BrainKart.com https://play.google.com/store/apps/details?id=info.therithal.brainkart.annauniversitynotes&hl=en_IN",
+    "source": "Introduction to Operating Systems - CS3451 - Question Bank and Important 2 Marks Questions with Answer - Copy.pdf",
+    "page": 28
+  }
+]

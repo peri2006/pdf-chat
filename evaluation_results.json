@@ -1,0 +1,44 @@
+{
+  "status": "completed",
+  "scores": {
+    "faithfulness": 0.9,
+    "answer_relevance": 1.0,
+    "context_recall": 0.5,
+    "context_precision": 0.95
+  },
+  "engine": "custom_llm_evaluator",
+  "individual_results": [
+    {
+      "question": "What happens when a high priority task is indirectly preempted by a lower priority task?",
+      "ground_truth": "It effectively inverts the relative priorities of the two tasks, violating the priority model where high priority tasks should only be prevented from running by higher priority tasks or briefly by low priority tasks that quickly complete their use of a shared resource.",
+      "answer": "When a high priority task is **indirectly preempted by a lower priority task**, it results in a phenomenon known as **priority inversion**. This occurs when:\n\n1. A low-priority task holds a resource (e.g., a lock or semaphore) that the high-priority task requires.\n2. While the low-priority task holds the resource, a medium-priority task preempts it and starts executing.\n3. The high-priority task is now unable to proceed because the low-priority task still holds the resource, and the medium-priority task continues to run, effectively blocking the high-priority task.\n4. This violates the priority model, as the high-priority task is indirectly preempted by the lower-priority task, \"inverting\" their relative priorities [Introduction to Operating Systems - CS3451 - Question Bank and Important 2 Marks Questions with Answer - Copy.pdf (p. 35)].",
+      "contexts": [
+        "which a high priority task is indirectly preempted by a lower priority task effectively \"inverting\" the relative priorities of the two tasks. This violates the priority model that high priority tasks can only be prevented from running by higher priority tasks and briefly by low priority tasks which will quickly complete their use of a resource shared by the high and low priority tasks. www.BrainKart.com https://play.google.com/store/apps/details?id=info.therithal.brainkart.annauniversitynotes&hl=en_IN",
+        "which a high priority task is indirectly preempted by a lower priority task effectively \"inverting\" the relative priorities of the two tasks. This violates the priority model that high priority tasks can only be prevented from running by higher priority tasks and briefly by low priority tasks which will quickly complete their use of a resource shared by the high and low priority tasks. www.BrainKart.com https://play.google.com/store/apps/details?id=info.therithal.brainkart.annauniversitynotes&hl=en_IN",
+        "d of the I/O subsystem. A task that processes data from disk, for example, counting the number of lines in a file is likely to be I/O bound. 45. What resources are required to create threads (NOV/DEC 2016) [R] When a thread is created, the thread does not require any new resources to execute the thread shares the resources like memory of the process to which they belong. The benefit of code sharing is that it allows an application to have several different threads of activity all within the same address space. 46. \u201dPriority inversion is a condition that occurs in real time systems where a low priority process is starved because higher priority processes have gained hold of the CPU\u201d-Comment on this statement. (APR/MAY 2017) [An] Priority inversion is a problematic scenario in scheduling in which a high priority task is indirectly preempted by a lower priority task effectively \"inverting\" the relative priorities of the two tasks.",
+        "d of the I/O subsystem. A task that processes data from disk, for example, counting the number of lines in a file is likely to be I/O bound. 45. What resources are required to create threads (NOV/DEC 2016) [R] When a thread is created, the thread does not require any new resources to execute the thread shares the resources like memory of the process to which they belong. The benefit of code sharing is that it allows an application to have several different threads of activity all within the same address space. 46. \u201dPriority inversion is a condition that occurs in real time systems where a low priority process is starved because higher priority processes have gained hold of the CPU\u201d-Comment on this statement. (APR/MAY 2017) [An] Priority inversion is a problematic scenario in scheduling in which a high priority task is indirectly preempted by a lower priority task effectively \"inverting\" the relative priorities of the two tasks."
+      ],
+      "scores": {
+        "faithfulness": 0.8,
+        "answer_relevance": 1.0,
+        "context_recall": 0.8
+      }
+    },
+    {
+      "question": "What is the source of the 'DEPT OF CSE PA GE 21 management?' question from November/December 2016?",
+      "ground_truth": "The source is BrainKart.com, accessible via the URL: https://play.google.com/store/apps/details?id=info.therithal.brainkart.annauniversitynotes&hl=en_IN",
+      "answer": "The \"DEPT OF CSE PA GE 21 management\" question is from the **November/December 2016** examination paper and is associated with **Anna University** resources. The question appears in a question bank document hosted on **BrainKart**, a platform that provides study materials and notes for Anna University courses.\n\nThe specific question is part of a **8-mark (U-grade) question** in the document:\n- *\"DEPT OF CSE PA GE 21 management? (8) [U] (NOV/DEC 2016)\"* **[Introduction to Operating Systems - CS3451 - Question Bank and Important 2 Marks Questions with Answer - Copy.pdf (p. 18)]**.",
+      "contexts": [
+        "DEPT OF CSE PA GE 21 management? (8) [U] (NOV/DEC 2016) www.BrainKart.com https://play.google.com/store/apps/details?id=info.therithal.brainkart.annauniversitynotes&hl=en_IN",
+        "DEPT OF CSE PA GE 21 management? (8) [U] (NOV/DEC 2016) www.BrainKart.com https://play.google.com/store/apps/details?id=info.therithal.brainkart.annauniversitynotes&hl=en_IN",
+        "DEPT OF CSE PA GE 21 19) (i) Give an example of a situation in which ordinary pipes are more suitable than named pipes and an example of a situation in which named pipes are more suitable than ordinary pipes. (8) (NOV/DEC 2016) [An] (ii) Describe the differences among short-term, medium-term, and long term scheduling [U](8) (NOV/DEC 2016) 20) (i) Explain why interrupts are not appropriate for implementing synchronization primitives in multiprocessor systems[An] (8) (NOV/DEC 2016) (i) What are the different thread libraries used? Explain any one with example [An](8) (NOV/DEC 2016) 21) Consider the following set of processes, with the length of the CPU-burst time in given ms: Process Burst Time Arrival Time P1 8 0.00 P2 4 1.001 P3 9 2.001 P4 5 3.001 P5 3 4.001 Draw four Gantt charts illustrating the execution of these processes using FCFC,SJF, Priority and RR (Quantum=2) scheduling. Also calculate waiting time and turnaround time for each scheduling algorithms [E].",
+        "DEPT OF CSE PA GE 21 19) (i) Give an example of a situation in which ordinary pipes are more suitable than named pipes and an example of a situation in which named pipes are more suitable than ordinary pipes. (8) (NOV/DEC 2016) [An] (ii) Describe the differences among short-term, medium-term, and long term scheduling [U](8) (NOV/DEC 2016) 20) (i) Explain why interrupts are not appropriate for implementing synchronization primitives in multiprocessor systems[An] (8) (NOV/DEC 2016) (i) What are the different thread libraries used? Explain any one with example [An](8) (NOV/DEC 2016) 21) Consider the following set of processes, with the length of the CPU-burst time in given ms: Process Burst Time Arrival Time P1 8 0.00 P2 4 1.001 P3 9 2.001 P4 5 3.001 P5 3 4.001 Draw four Gantt charts illustrating the execution of these processes using FCFC,SJF, Priority and RR (Quantum=2) scheduling. Also calculate waiting time and turnaround time for each scheduling algorithms [E]."
+      ],
+      "scores": {
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "context_recall": 0.2
+      }
+    }
+  ]
+}
